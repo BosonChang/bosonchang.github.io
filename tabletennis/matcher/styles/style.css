@@ -596,3 +596,21 @@ summary:focus-visible {
 .hide-switch {
     margin-top: 0.7rem;
 }
+
+/* an open Advanced panel is too tall for a sticky column; let the page scroll it */
+.matcher-controls:has(.advanced[open]) {
+    position: static;
+    max-height: none;
+    overflow: visible;
+}
+
+@media (pointer: coarse) {
+    .switch,
+    .gear-details summary,
+    .gear-link a,
+    .target-row input[type="range"] {
+        min-height: 2.75rem;
+    }
+
+    .gear-link a { display: inline-flex; align-items: center; }
+}

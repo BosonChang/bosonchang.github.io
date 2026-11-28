@@ -7,7 +7,7 @@ let unlocked = false;
 let state = false;
 
 card.addEventListener("click", (event) => {
-    if (event.target !== txtbox && event.target !== unlock) {
+    if (!event.target.closest(".password-field, #unlock")) {
         state = !state;
         if (state) {
             card.style.transform = "rotateY(180deg)"

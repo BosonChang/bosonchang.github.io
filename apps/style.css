@@ -56,3 +56,14 @@ div.app-card:hover { box-shadow: none; scale: 1; }
     .app-grid { grid-template-columns: 1fr; }
     .app-card { min-height: unset; }
 }
+
+/* prose lists (privacy, support); .link-list keeps its dotted rules */
+#content-area ul:not(.link-list) {
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin-block: 0.8rem;
+    font-size: clamp(1rem, 1.25vw, 1.15rem);
+    line-height: 1.55;
+}
+
+#content-area ul:not(.link-list) li { margin-bottom: 0.4rem; }

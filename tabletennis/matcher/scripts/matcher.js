@@ -164,7 +164,7 @@ function pool() {
     if (withHandle.length) {
       blades = withHandle;
     } else {
-      notes.add(`No blades with a ${HANDLE_NAMES[handle].toLowerCase()} handle in this selection, so all handles are shown.`);
+      notes.add(`No blades with ${/^[aeiou]/i.test(HANDLE_NAMES[handle]) ? "an" : "a"} ${HANDLE_NAMES[handle].toLowerCase()} handle in this selection, so all handles are shown.`);
     }
   }
   return { blades, forehands, backhands, notes: [...notes] };
@@ -248,7 +248,7 @@ function buildAdvanced() {
       slider.id = id;
       slider.min = "1";
       slider.max = "10";
-      slider.step = "1";
+      slider.step = "0.1";
       slider.value = "6";
       row.append(label, output, slider);
       box.appendChild(row);
@@ -475,7 +475,7 @@ function finishCard(body, item, specs) {
   details.appendChild(specs);
   body.appendChild(details);
   const linkP = el("p", "gear-link");
-  const link = el("a", "", `View on the ${item.shop}`);
+  const link = el("a", "", item.shop === "RevSpin" ? "View on RevSpin" : `View on the ${item.shop}`);
   link.href = item.productUrl;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
