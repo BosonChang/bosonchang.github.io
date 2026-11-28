@@ -44,9 +44,6 @@ body { display: flex; flex-direction: column; }
 
 .app-monogram { display: grid; place-items: center; font-size: 3vh; }
 
-/* unpublished apps are not links, so no hover lift */
-div.app-card:hover { box-shadow: none; scale: 1; }
-
 .app-info { flex: 1; }
 
 .app-info .headline h2 { margin-bottom: 0; }
