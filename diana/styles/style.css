@@ -1,4 +1,10 @@
 #content-area{
+    width: 100%;
+    min-height: 70vh;
+    padding-block: 3vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background: linear-gradient(180deg, transparent 0, black 100%);
 }
 
@@ -26,13 +32,41 @@
     height: 100%;
     justify-content: center;
     display: flex;
+    flex-direction: column;
     align-items: center;
+    gap: 1rem;
+    padding: 1rem;
     background-color: pink;
     transform: rotateY(180deg);
 }
 
 
 body {
-    overflow: hidden;
+    overflow-x: hidden;
     margin: 0;
+}
+
+.password-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: 100%;
+    max-width: 16rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+#txtbox, #unlock {
+    font: 1rem var(--serif-body);
+    padding: 0.6rem 0.8rem;
+    border: 1px solid var(--ink);
+}
+
+#txtbox { background: var(--paper); width: 100%; }
+
+#unlock {
+    background: var(--ink);
+    color: var(--paper);
+    cursor: pointer;
+    user-select: none;
 }

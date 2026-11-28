@@ -42,7 +42,9 @@ hr {
 }
 
 @media (max-width: 100vh) {
-  .post .frame-container {
+  .post .frame-container,
+  .post .frame-container.left,
+  .post .frame-container.right {
     float: none;
     width: 100%;
     margin-inline: 0;
