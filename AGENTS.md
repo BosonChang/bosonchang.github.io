@@ -153,3 +153,16 @@ Run from the repository root:
 - `handmade/` mirrors an older version of several pages (including an older
   `tabletennis/` without the matcher). It is explicitly out of scope per its
   frozen/archive status above — do not add a matching `handmade/tabletennis/matcher/`.
+
+<!-- skills:start -->
+## Skills for this project
+Use these when the task fits. They are installed on Boson's Windows PC; if one isn't available in
+your harness (server1, Mac, another agent), skip it. For anything not covered, check `skill-library`.
+- `frontend-design` for page design; `design:accessibility-review` for WCAG checks.
+- `searchfit-seo:seo-check`, `searchfit-seo:on-page-seo` and `searchfit-seo:generate-schema` for SEO.
+- `anthropic-skills:built-in-browser` or `playwright` to check pages render.
+- None of these may add a build step, bundler or package manager (see the contract above).
+- General workflow: `investigate-first` for unclear failures, then `surgical-patch` (fixes) or
+  `safe-refactor` (restructuring); `verify-and-stop` to prove it's done; `caveman-commit` for commit
+  messages; `/code-review` on the diff before committing.
+<!-- skills:end -->
